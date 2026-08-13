@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENDLESS NAFAY SERVERS</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;700;900&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- WELCOME SCREEN ANIMATION -->
+    <div id="welcome-screen" class="welcome-screen">
+        <div class="welcome-content">
+            <h1 class="welcome-text">WELCOME TO NAFAY SERVERS</h1>
+        </div>
+    </div>
+
+    <!-- MAIN APP WRAPPER -->
+    <div id="app-wrapper" class="app-wrapper hidden">
+        
+        <!-- HEADER / NAVIGATION -->
+        <header class="main-header">
+            <div class="logo-container">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">MALIK NAFAY SERVERS</span>
+            </div>
+            
+            <div class="header-controls">
+                <button id="theme-toggle-btn" class="icon-btn" title="Toggle Theme">🌓</button>
+                <button id="nav-home-btn" class="nav-link-btn">HOME</button>
+                <button id="nav-servers-btn" class="nav-link-btn">OTHER SERVERS</button>
+                <button id="nav-privacy-btn" class="nav-link-btn">PRIVACY POLICY</button>
+                <button id="nav-signin-btn" class="primary-btn-sm">SIGN IN</button>
+            </div>
+        </header>
+
+        <!-- MAIN CONTAINER -->
+        <main class="main-content">
+
+            <!-- HOME VIEW: LANDING & CATEGORIES -->
+            <section id="view-home" class="view-section active">
+                
+                <div class="hero-banner">
+                    <h1 class="glitch-title">ENDLESS NAFAY SERVERS</h1>
+                    <p class="hero-subtitle">Next-generation gaming intelligence, AI simulations, and adaptive quiz ecosystems.</p>
+                    
+                    <!-- 3 Animated Info Boxes -->
+                    <div class="info-boxes-grid">
+                        <div class="info-box glow-box">
+                            <span class="info-number" id="visitor-count">21.4K</span>
+                            <span class="info-label">PEOPLE ONLINE</span>
+                        </div>
+                        <div class="info-box glow-box">
+                            <span class="info-icon-glow">🌐</span>
+                            <span class="info-label">LIVE POLL ECOSYSTEM</span>
+                        </div>
+                        <div class="info-box glow-box" id="box-visit-servers" style="cursor: pointer;">
+                            <span class="info-icon-glow">🚀</span>
+                            <span class="info-label">VISIT MALIK NAFAY SERVERS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- WORKING BUTTONS SUB-NAV -->
+                <div class="working-buttons-section">
+                    <h3 class="section-subtitle">WORKING BUTTONS</h3>
+                    <div class="action-buttons-row">
+                        <button class="action-btn" data-action="home">HOME</button>
+                        <button class="action-btn" data-action="servers">OTHER SERVERS</button>
+                        <button class="action-btn" data-action="privacy">PRIVACY POLICY</button>
+                        <button class="action-btn" data-action="signin">SIGN IN</button>
+                    </div>
+                </div>
+
+                <!-- TODAY'S QUIZ BANNER -->
+                <div class="todays-quiz-card glow-card">
+                    <div class="daily-badge">🌟 TODAY'S QUIZ</div>
+                    <h2>Daily Master Challenge</h2>
+                    <p>10 New Questions handpicked for today's elite players. Secure your daily streak bonus!</p>
+                    <button id="start-daily-btn" class="neon-btn">PLAY DAILY QUIZ (10 Qs)</button>
+                </div>
+
+                <!-- QUIZ CATEGORY CARDS -->
+                <div class="categories-section">
+                    <h3 class="section-subtitle">SELECT QUIZ ECOSYSTEM</h3>
+                    <div class="categories-grid">
+                        
+                        <!-- CARD 1: RANDOM QUIZ -->
+                        <div class="category-card glow-card" data-category="random">
+                            <div class="card-icon">🎲</div>
+                            <h3>RANDOM QUIZ</h3>
+                            <p>Dynamic question generator pulling from multi-domain global databases.</p>
+                            <button class="card-play-btn">LAUNCH ➔</button>
+                        </div>
+
+                        <!-- CARD 2: PAKISTAN QUIZ -->
+                        <div class="category-card glow-card" data-category="pakistan">
+                            <div class="card-icon">🇵🇰</div>
+                            <h3>PAKISTAN QUIZ</h3>
+                            <p>Explore PK Knowledge, Culture, Fun Land, and opinion trackers.</p>
+                            <button class="card-play-btn">EXPLORE ➔</button>
+                        </div>
+
+                        <!-- CARD 3: ABOUT YOU -->
+                        <div class="category-card glow-card" data-category="about-you">
+                            <div class="card-icon">🧠</div>
+                            <h3>ABOUT YOU</h3>
+                            <p>Fun personal preference tests, lifestyle matrices, and vibe checks.</p>
+                            <button class="card-play-btn">START ➔</button>
+                        </div>
+
+                        <!-- CARD 4: FUN LAND -->
+                        <div class="category-card glow-card" data-category="fun-land">
+                            <div class="card-icon">🎢</div>
+                            <h3>FUN LAND</h3>
+                            <p>Animals, movies, and fruit universe trivia designed for pure entertainment.</p>
+                            <button class="card-play-btn">ENTER ➔</button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- BADGES & ACHIEVEMENTS SECTION -->
+                <div class="achievements-section">
+                    <h3 class="section-subtitle">BADGES & ACHIEVEMENTS</h3>
+                    <div class="badges-grid" id="badges-container">
+                        <!-- Populated via JS -->
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- SUB-CATEGORIES VIEW (PAKISTAN QUIZ SUB-MENU) -->
+            <section id="view-subcategories" class="view-section">
+                <button class="back-btn" id="back-to-home-btn">← BACK TO HOME</button>
+                <div class="subcategories-header">
+                    <h2>PAKISTAN QUIZ MATRIX</h2>
+                    <p>Select specialized sub-module below:</p>
+                </div>
+                <div class="subcategories-grid">
+                    <div class="category-card glow-card" data-subcategory="pk-knowledge">
+                        <div class="card-icon">📚</div>
+                        <h3>PK KNOWLEDGE</h3>
+                        <p>Objective facts, geography, history, and official statistics.</p>
+                        <button class="card-play-btn">PLAY MODULE ➔</button>
+                    </div>
+                    <div class="category-card glow-card" data-subcategory="pk-about-you">
+                        <div class="card-icon">👥</div>
+                        <h3>ABOUT YOU (PK)</h3>
+                        <p>Personal choices tailored to regional food, cities, and travel.</p>
+                        <button class="card-play-btn">PLAY MODULE ➔</button>
+                    </div>
+                    <div class="category-card glow-card" data-subcategory="pk-fun-land">
+                        <div class="card-icon">🎉</div>
+                        <h3>FUN LAND</h3>
+                        <p>Lighthearted entertainment and regional preferences.</p>
+                        <button class="card-play-btn">PLAY MODULE ➔</button>
+                    </div>
+                    <div class="category-card glow-card" data-subcategory="pk-random">
+                        <div class="card-icon">🔀</div>
+                        <h3>RANDOM QUIZ</h3>
+                        <p>Mixed regional assortment for ultimate challenge seekers.</p>
+                        <button class="card-play-btn">PLAY MODULE ➔</button>
+                    </div>
+                    <div class="category-card glow-card" data-subcategory="pk-choose-one">
+                        <div class="card-icon">✅</div>
+                        <h3>CHOOSE ONE (YES/NO)</h3>
+                        <p>Rapid fire world facts with Yes or No verification.</p>
+                        <button class="card-play-btn">PLAY MODULE ➔</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DIFFICULTY SELECTION VIEW -->
+            <section id="view-difficulty" class="view-section">
+                <button class="back-btn" id="back-from-diff-btn">← BACK</button>
+                <div class="difficulty-container">
+                    <h2>SELECT DIFFICULTY LEVEL</h2>
+                    <p>Configure operational challenge parameters before initializing quiz core.</p>
+                    <div class="difficulty-grid">
+                        <button class="diff-card glow-card diff-easy" data-difficulty="easy">
+                            <span class="diff-icon">🟢</span>
+                            <h3>EASY</h3>
+                            <p>Extended timers, forgiving evaluation metrics.</p>
+                        </button>
+                        <button class="diff-card glow-card diff-medium" data-difficulty="medium">
+                            <span class="diff-icon">🟡</span>
+                            <h3>MEDIUM</h3>
+                            <p>Standard speed, balanced point multipliers.</p>
+                        </button>
+                        <button class="diff-card glow-card diff-hard" data-difficulty="hard">
+                            <span class="diff-icon">🔴</span>
+                            <h3>HARD</h3>
+                            <p>High speed, strict time limits, maximum prestige.</p>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ACTIVE QUIZ VIEW -->
+            <section id="view-quiz" class="view-section">
+                
+                <!-- TOP BAR -->
+                <div class="quiz-top-bar">
+                    <div class="quiz-meta-left">
+                        <span id="quiz-logo-badge">⚡ NAFAY QUIZ</span>
+                        <span id="quiz-counter">Question 1/30</span>
+                    </div>
+                    <div class="quiz-meta-center">
+                        <div class="timer-display">
+                            <span id="timer-icon">⏱️</span>
+                            <span id="timer-seconds">15</span>s
+                        </div>
+                    </div>
+                    <div class="quiz-meta-right">
+                        <span class="score-badge">Score: <strong id="live-score">0</strong></span>
+                        <span class="streak-badge" id="streak-display">🔥 0</span>
+                    </div>
+                </div>
+
+                <!-- PROGRESS BAR -->
+                <div class="quiz-progress-track">
+                    <div id="quiz-progress-bar" class="quiz-progress-fill"></div>
+                </div>
+
+                <!-- AI HOST CORNER WIDGET -->
+                <div class="ai-host-container" id="ai-host-box">
+                    <div class="ai-host-avatar">🤖</div>
+                    <div class="ai-host-speech" id="ai-host-text">Ready bro? 😎</div>
+                </div>
+
+                <!-- CENTER QUESTION CARD -->
+                <div class="quiz-main-card glow-card" id="question-card-wrapper">
+                    <div class="question-header-tags">
+                        <span id="q-category-tag" class="tag">CATEGORY</span>
+                        <span id="q-type-tag" class="tag">STANDARD</span>
+                    </div>
+                    <h2 id="question-text" class="question-title">Loading question matrix...</h2>
+                </div>
+
+                <!-- OPTIONS GRID -->
+                <div class="options-grid" id="options-container">
+                    <!-- Populated dynamically -->
+                </div>
+
+                <!-- BOTTOM LIFELINES & CONTROLS -->
+                <div class="quiz-bottom-controls">
+                    <button id="lifeline-hint-btn" class="lifeline-btn">💡 Hint</button>
+                    <button id="lifeline-5050-btn" class="lifeline-btn">⚡ 50/50</button>
+                    <button id="next-question-btn" class="primary-btn hidden">Next Question ➔</button>
+                </div>
+
+            </section>
+
+            <!-- RESULT SCREEN VIEW -->
+            <section id="view-result" class="view-section">
+                <div class="result-card glow-card">
+                    <div class="result-header-icon">🎉</div>
+                    <h2 id="result-title">QUIZ COMPLETE!</h2>
+                    <p class="result-subtitle" id="result-host-remark">Aaj tumne mujhe impress kar diya.</p>
+                    
+                    <div class="result-stats-grid">
+                        <div class="stat-box">
+                            <span>Final Score</span>
+                            <strong id="res-score">24/30</strong>
+                        </div>
+                        <div class="stat-box">
+                            <span>Correct</span>
+                            <strong id="res-correct" class="text-green">24</strong>
+                        </div>
+                        <div class="stat-box">
+                            <span>Wrong</span>
+                            <strong id="res-wrong" class="text-red">6</strong>
+                        </div>
+                        <div class="stat-box">
+                            <span>Accuracy</span>
+                            <strong id="res-accuracy">80%</strong>
+                        </div>
+                    </div>
+
+                    <div class="result-meta-info">
+                        <div><span>Streak:</span> <strong id="res-streak">0</strong></div>
+                        <div><span>Difficulty:</span> <strong id="res-difficulty">Medium</strong></div>
+                        <div><span>Category:</span> <strong id="res-category">General</strong></div>
+                    </div>
+
+                    <div class="result-actions">
+                        <button id="btn-play-again" class="primary-btn">PLAY AGAIN</button>
+                        <button id="btn-new-category" class="action-btn">NEW CATEGORY</button>
+                        <button id="btn-home" class="action-btn">HOME</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- OTHER SERVERS VIEW -->
+            <section id="view-servers" class="view-section">
+                <button class="back-btn" id="back-from-servers-btn">← BACK TO HOME</button>
+                <div class="servers-header">
+                    <h2>OTHER MALIK NAFAY SERVERS</h2>
+                    <p>Explore decentralized server instances and creative web architecture nodes.</p>
+                </div>
+                <div class="servers-grid">
+                    <div class="server-card glow-card">
+                        <div class="server-icon">🎵</div>
+                        <h3>NAFAY MUSIC LABS</h3>
+                        <p>Advanced AI audio composition suite and production hub.</p>
+                        <a href="https://maliknafaytop10.github.io/the-ultimate-song/" target="_blank" class="server-link-btn">LAUNCH NODE ➔</a>
+                    </div>
+                    <div class="server-card glow-card">
+                        <div class="server-icon">⚡</div>
+                        <h3>ELEVEN PRO SYSTEM</h3>
+                        <p>High-performance utility routing and interactive dashboard.</p>
+                        <a href="https://maliknafaytop10.github.io/ELEVEN-PRO-/" target="_blank" class="server-link-btn">LAUNCH NODE ➔</a>
+                    </div>
+                    <div class="server-card glow-card">
+                        <div class="server-icon">📜</div>
+                        <h3>POETS WRITES ENGINE</h3>
+                        <p>Expressive literary archival storage and creative text engine.</p>
+                        <a href="https://maliknafaytop10.github.io/POETS-WRITES/" target="_blank" class="server-link-btn">LAUNCH NODE ➔</a>
+                    </div>
+                    <div class="server-card glow-card">
+                        <div class="server-icon">🌐</div>
+                        <h3>GEN Z ERA TRENDS</h3>
+                        <p>Cultural preference mapping and polling infrastructure.</p>
+                        <a href="https://maliknafaytop10.github.io/NEW-ERA/" target="_blank" class="server-link-btn">LAUNCH NODE ➔</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PRIVACY POLICY VIEW -->
+            <section id="view-privacy" class="view-section">
+                <button class="back-btn" id="back-from-privacy-btn">← BACK TO HOME</button>
+                <div class="privacy-container glow-card">
+                    <h2>DATA SOVEREIGNTY & PRIVACY POLICY</h2>
+                    <p class="privacy-date">Effective Date: 2026 Edition | Malik Nafay Labs</p>
+                    
+                    <div class="privacy-content-block">
+                        <h3>1. Local Storage Architecture</h3>
+                        <p>Endless Nafay Servers utilizes standard browser <code>localStorage</code> to preserve your active theme preferences, cumulative scores, daily quiz challenges, and earned platform badges locally on your hardware. No external tracking cookies are deployed.</p>
+                        
+                        <h3>2. Quiz Data Handling</h3>
+                        <p>All quiz progression, accuracy metrics, and opinion responses are calculated client-side in real-time. Personal preference choices remain anonymous and non-judgmental.</p>
+                        
+                        <h3>3. Cyber Security Notice</h3>
+                        <p>Any malicious payload injections, automated scraping, or unauthorized access attempts targeting Malik Nafay Labs architectures are logged and monitored under active protocol standards.</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="main-footer">
+            <div class="footer-content">
+                <span>© 2026 ENDLESS NAFAY SERVERS. All Rights Reserved.</span>
+                <span class="footer-lab">Architected by Malik Nafay Labs</span>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- SIGN-IN MODAL -->
+    <div id="signin-modal" class="modal-overlay hidden">
+        <div class="modal-card glow-card">
+            <div class="modal-header">
+                <h3>SECURE SESSION GATEWAY</h3>
+                <button id="close-modal-btn" class="close-btn">&times;</button>
+            </div>
+            <p>Verify your access context path to unlock specialized engine analytical metrics.</p>
+            <div class="signin-form">
+                <div class="form-group">
+                    <label>Agent / User ID</label>
+                    <input type="text" id="signin-username" placeholder="Enter Malik Nafay ID..." class="text-input">
+                </div>
+                <div class="form-group">
+                    <label>Access Security Key</label>
+                    <input type="password" id="signin-password" placeholder="••••••••" class="text-input">
+                </div>
+                <button id="submit-signin-btn" class="primary-btn full-width">AUTHENTICATE SESSION</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- HINT MODAL -->
+    <div id="hint-modal" class="modal-overlay hidden">
+        <div class="modal-card glow-card">
+            <div class="modal-header">
+                <h3>💡 AI HINT MODULE</h3>
+                <button id="close-hint-btn" class="close-btn">&times;</button>
+            </div>
+            <p id="hint-text-content" class="hint-message">Analyzing question pattern parameters...</p>
+            <button id="dismiss-hint-btn" class="primary-btn full-width">UNDERSTOOD</button>
+        </div>
+    </div>
+
+    <!-- SCRIPTS -->
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
